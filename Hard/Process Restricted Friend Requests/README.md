@@ -2,7 +2,7 @@
 
 **Difficulty**: Hard  
 **Language**: Java  
-**Problem URL**: [https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question&envId=2026-11-29)  
+**Problem URL**: [https://leetcode.com/problems/process-restricted-friend-requests/?envType=daily-question&envId=2026-11-29](https://leetcode.com/problems/process-restricted-friend-requests/?envType=daily-question&envId=2026-11-29)  
 
 ## Submission Details
 - **Status**: Accepted
