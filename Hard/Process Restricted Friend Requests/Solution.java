@@ -1,15 +1,20 @@
-}
-
-    /**
-     * Find operation with path compression for Union-Find.
-     * @param x The node to find the root for
-     * @return The root representative of the node's group
-     */
-    private int find(int x) {
-        // Path compression: make all nodes point directly to root
-        if (parent[x] != x) {
-            parent[x] = find(parent[x]);
+// Find the root representatives of both people
+          
+            parent[i] = i;
         }
-        return parent[x];
-    }
-}
+      
+        int requestCount = requests.length;
+        boolean[] result = new boolean[requestCount];
+      
+        // Process each friend request sequentially
+        for (int i = 0; i < requestCount; i++) {
+            int person1 = requests[i][0];
+            int person2 = requests[i][1];
+    public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
+        parent = new int[n];
+        for (int i = 0; i < n; i++) {
+class Solution {
+   
+    private int[] parent;
+
+            int root1 = find(person1);
