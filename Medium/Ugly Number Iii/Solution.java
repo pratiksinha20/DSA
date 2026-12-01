@@ -1,20 +1,20 @@
-// Count how many ugly numbers <= mid
+// Count ugly numbers <= x using inclusion-exclusion principle
+        long count = x / a + x / b + x / c
+                    - x / lcmAB - x / lcmBC - x / lcmAC
+                    + x / lcmABC;
+        return count >= n;
+    private boolean feasible(long x) {
 
+        return (int) firstTrueIndex;
     }
-        return x / gcd(x, y) * y;
-    private static long lcm(long x, long y) {
 
-    // Function to compute LCM
-    }
-        return x;
-            x = temp;
         }
-            y = x % y;
-            long temp = y;
-        while (y != 0) {
-    private static long gcd(long x, long y) {
-    // Function to compute GCD
+            } else {
+                left = mid + 1;
+            }
+                right = mid - 1;
+                firstTrueIndex = mid;
+            if (feasible(mid)) {
 
-public class UglyNumberIII {
-
-import java.util.*;
+            long mid = left + (right - left) / 2;
+        while (left <= right) {
