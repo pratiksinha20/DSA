@@ -2,7 +2,7 @@
 
 **Difficulty**: Medium  
 **Language**: Java  
-**Problem URL**: [https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question&envId=2026-12-01)  
+**Problem URL**: [https://leetcode.com/problems/ugly-number-iii/?envType=daily-question&envId=2026-12-01](https://leetcode.com/problems/ugly-number-iii/?envType=daily-question&envId=2026-12-01)  
 
 ## Submission Details
 - **Status**: Accepted
