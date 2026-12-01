@@ -1,16 +1,20 @@
-// Calculate subtotal for this product
-            int subtotal = productPriceMap.get(productId) * quantity;
-          
-            // Apply discount if applicable and add to total bill
-            totalBill += subtotal - (applicableDiscount * subtotal) / 100.0;
-        }
+double totalBill = 0.0;
       
-        return totalBill;
-    }
-}
+        customerCount++;
+        int applicableDiscount = (customerCount % n == 0) ? discountPercentage : 0;
+    public double getBill(int[] product, int[] amount) {
 
-/**
- * Your Cashier object will be instantiated and called as such:
- * Cashier obj = new Cashier(n, discount, products, prices);
- * double param_1 = obj.getBill(product,amount);
- */
+    }
+        }
+            productPriceMap.put(products[i], prices[i]);
+        for (int i = 0; i < products.length; i++) {
+      
+        this.discountPercentage = discount;
+        this.n = n;
+    public Cashier(int n, int discount, int[] products, int[] prices) {
+    
+        for (int i = 0; i < product.length; i++) {
+            int productId = product[i];
+            int quantity = amount[i];
+          
+            int subtotal = productPriceMap.get(productId) * quantity;
