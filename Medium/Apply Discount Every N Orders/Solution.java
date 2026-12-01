@@ -1,20 +1,19 @@
-this.discountPercentage = discount;
-        this.n = n;
-    public Cashier(int n, int discount, int[] products, int[] prices) {
-     */
-     * @param prices - Array of corresponding product prices
+double totalBill = 0.0;
+    
+        for (int i = 0; i < product.length; i++) {
+            int productId = product[i];
+            int quantity = amount[i];
+          
+            // Calculate subtotal for this product
+            int subtotal = productPriceMap.get(productId) * quantity;
+          
+            // Apply discount if applicable and add to total bill
+            totalBill += subtotal - (applicableDiscount * subtotal) / 100.0;
+        }
+      
+        return totalBill;
+    }
+}
 
-    /**
-     * Constructor to initialize the cashier system
-     * @param n - Every nth customer receives a discount
-     * @param discount - The discount percentage to apply
-     * @param products - Array of product IDs
-    private int n;
-    // Discount percentage to apply
-    private int discountPercentage;
-    // Map to store product ID to price mapping
-    private Map<Integer, Integer> productPriceMap = new HashMap<>();
-class Cashier {
-    // Counter to track the number of customers
-    private int customerCount;
-    // Every nth customer gets a discount
+/**
+ * Your Cashier object will be instantiated and called as such:
