@@ -1,19 +1,19 @@
-int[] dp = new int[budget + 1];
-        // dp[i] = max copies achievable with budget i
-        Arrays.sort(items, Comparator.comparingInt(a -> a[1]));
+int[][] sortedItems = new int[n][2];
+            if (freq[f] == 0) continue;
+            for (int m = f; m <= n; m += f) {
+                divCount[f] += freq[m];
+            }
+        }
+        for (int f = 1; f <= n; f++) {
 
-/**
- * LeetCode 3947 - Maximum Number of Items From Sale II
- *
- * Problem:
- * Given items[i] = [factor, price] and a budget, you can buy items.
- * If factor_x divides factor_y, buying one copy of item_x gives one free copy of item_y.
- * Return the maximum total number of copies (purchased + free) you can obtain.
- */
-public class MaximumItemsFromSaleII {
+        int[] divCount = new int[n + 1];
+            minPrice = Math.min(minPrice, item[1]);
+        }
 
-    public int maximumItems(int[][] items, int budget) {
+        for (int[] item : items) {
+            freq[item[0]]++;
+        int minPrice = Integer.MAX_VALUE;
         int n = items.length;
-
-        // Sort items by price ascending for greedy purchase
-import java.util.*;
+        int[] freq = new int[n + 1];
+class Solution {
+    public int maximumSaleItems(int[][] items, int budget) {
