@@ -1,19 +1,20 @@
-for (int childNode : adjacencyList[currentNode]) {
-        // Recursively process all children
+for (int childNode = 1; childNode < nodeCount; ++childNode) {
+        // Build adjacency list from parent array (skip root at index 0)
       
-        charToNodeStack[charIndex].add(currentNode);
-        // Push current node onto the stack for its character
+        Arrays.setAll(charToNodeStack, index -> new ArrayList<>());
+        Arrays.setAll(adjacencyList, index -> new ArrayList<>());
+        // Create empty lists for each node and character
       
-        int charIndex = characters[currentNode] - 'a';
-        // Get character index (0-25 for a-z)
+        this.characters = s.toCharArray();
+        adjacencyList = new List[nodeCount];
+        charToNodeStack = new List[26];  // 26 letters in alphabet
+        // Initialize data structures
+        int nodeCount = s.length();
       
-        // Initialize current node's subtree size to 1 (itself)
-        subtreeSizes[currentNode] = 1;
-    private void dfs(int currentNode, int parentNode) {
+    public int[] findSubtreeSizes(int[] parent, String s) {
+    private char[] characters;  // Character array from input string
+    private int[] subtreeSizes;  // Result array storing subtree sizes
   
-        return subtreeSizes;
-    }
-        dfs(0, -1);  // Start DFS from root (node 0) with no parent (-1)
-      
-        subtreeSizes = new int[nodeCount];
-        // Initialize result array and perform DFS
+    private List<Integer>[] adjacencyList;  // Tree structure as adjacency list
+    private List<Integer>[] charToNodeStack;  // Stack of nodes for each character (a-z)
+class Solution {
