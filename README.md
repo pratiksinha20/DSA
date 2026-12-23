@@ -1,2 +1,2 @@
 # DSA Solutions
-code pushed Automatically from leetcode with solutio
+code pushed Automatically from leetcode with solution.
